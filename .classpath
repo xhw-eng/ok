@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <!-- 项目源码路径（必选） -->
+    <classpathentry kind="src" path="src"/>
+    <!-- JDK系统库（自动适配你的JDK） -->
+    <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+    <!-- 添加jcalendar-1.4.jar依赖（核心） -->
+    <classpathentry kind="lib" path="lib/jcalendar-1.4/lib/jcalendar-1.4.jar"/>
+    <!-- 输出目录（编译后的class文件存放处） -->
+    <classpathentry kind="output" path="bin"/>
+</classpath>
